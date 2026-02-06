@@ -8,7 +8,18 @@
   **WAGUAN BOOS**
   *WAGUAN BOSS*
   ~~WAGUANNNNNNNN~~
-  git status
+```c
+ #include <stdio.h>
+ int main() {
+int a = 5, b = 10, temp;
+     temp = a;
+     a = b;
+     b = temp;
+Pintf("a = %d, b = %d",a,b);
+     return 0;
+ }
+'''
+
   # MORNING TASK LIST
   * WAKE UP
   * BRUSH
