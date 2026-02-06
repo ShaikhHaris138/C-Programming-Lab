@@ -18,7 +18,7 @@ int a = 5, b = 10, temp;
 Pintf("a = %d, b = %d",a,b);
      return 0;
  }
-'''
+```
 
   # MORNING TASK LIST
   * WAKE UP
