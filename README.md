@@ -4,3 +4,16 @@
 - Rust
 - C/C++
 - Java
+  # Waguan
+  **WAGUAN BOOS**
+  *WAGUAN BOSS*
+  ~~WAGUANNNNNNNN~~
+  git status
+  # MORNING TASK LIST
+  * WAKE UP
+  * BRUSH
+  * CLOTHES WEARING CEREMONY
+  * GO SKOL
+  * COME BAK
+  * SLEEP
+  * REPEAT
